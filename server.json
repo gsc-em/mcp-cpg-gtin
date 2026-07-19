@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gsc-em/mcp-cpg-gtin",
+  "title": "MCP CPG Knowledge Graph",
+  "description": "BPC Agentic Commerce Data",
+  "version": "0.2.0",
+  "websiteUrl": "https://cpgknowledgegraph.ai",
+  "repository": {
+    "url": "https://github.com/gsc-em/mcp-cpg-gtin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.cpgknowledgegraph.ai/mcp"
+    }
+  ]
+}
