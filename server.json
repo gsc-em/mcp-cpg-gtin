@@ -3,7 +3,7 @@
   "name": "io.github.gsc-em/mcp-cpg-gtin",
   "title": "MCP CPG Knowledge Graph",
   "description": "BPC Agentic Commerce Data",
-  "version": "0.2.0",
+  "version": "1.5.0",
   "websiteUrl": "https://cpgknowledgegraph.ai",
   "repository": {
     "url": "https://github.com/gsc-em/mcp-cpg-gtin",
